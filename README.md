@@ -105,6 +105,3 @@ Database menggunakan MySQL dengan file SQL bernama `rakab.sql` yang tersedia di 
 
 GitHub: [@putriiqlimaaa](https://github.com/putriiqlimaaa)
 
----
-
-*Web-Based Cashier Information System Development.*
