@@ -1,0 +1,91 @@
+# Web Admin Kasir Penjualan
+
+Aplikasi Sistem Informasi Kasir Berbasis Web (Rakab Mercon) yang digunakan untuk membantu pengelolaan aktivitas penjualan, mulai dari pengelolaan data makanan, penambahan stok makanan, pelanggan, pesanan, transaksi, hingga laporan keuangan.
+
+## Fitur Utama
+
+- **Login & Logout:** Autentikasi pengguna untuk mengakses sistem.
+- **Dashboard:** Halaman utama admin.
+- **Data Makanan:** Mengelola informasi dan data makanan.
+- **Data Pelanggan:** Mengelola data pelanggan.
+- **Data Pesanan:** Mengelola pesanan pelanggan.
+- **Data Transaksi:** Mengelola dan memantau transaksi penjualan.
+- **Data Uang:** Mengelola data keuangan.
+- **Export Laporan:** Mengunduh laporan makanan, pelanggan, pesanan, transaksi, dan keuangan.
+
+## Teknologi yang Digunakan
+
+- PHP
+- MySQL
+- HTML
+- CSS
+- JavaScript
+
+## Struktur Project
+
+```text
+Web-Admin-Kasir-Penjualan/
+├── assets/
+├── css/
+├── js/
+├── ceklogin.php
+├── datamakanan.php
+├── export.php
+├── exportpelanggan.php
+├── exportpesanan.php
+├── exporttransaksi.php
+├── exportuang.php
+├── function.php
+├── index.php
+├── login.php
+├── logout.php
+├── masuk.php
+├── pelanggan.php
+├── pesanan.php
+├── rakab.sql
+├── transaksi.php
+├── uang.php
+└── view.php
+```
+
+## Instalasi dan Menjalankan Project
+
+1. Clone repository:
+
+   ```bash
+   git clone https://github.com/putriiqlimaaa/Web-Admin-Kasir-Penjualan.git
+   ```
+
+2. Pindahkan folder project ke direktori `htdocs` pada XAMPP.
+
+3. Jalankan Apache dan MySQL melalui XAMPP Control Panel.
+
+4. Buka phpMyAdmin melalui browser:
+
+   ```text
+   http://localhost/phpmyadmin
+   ```
+
+5. Buat database dan import file `rakab.sql`.
+
+6. Sesuaikan konfigurasi koneksi database pada file project jika diperlukan.
+
+7. Jalankan aplikasi melalui browser:
+
+   ```text
+   http://localhost/
+   ```
+
+## Database
+
+Database menggunakan MySQL dengan file SQL bernama `rakab.sql` yang tersedia di repository.
+
+## Developer
+
+**Putri Iqlima**
+
+GitHub: [@putriiqlimaaa](https://github.com/putriiqlimaaa)
+
+---
+
+*Web-Based Cashier Information System Development.*
