@@ -23,6 +23,7 @@ Aplikasi Sistem Informasi Kasir Berbasis Web (Rakab Mercon) yang digunakan untuk
   
 ## Screenshots
 <img src="https://github.com/putriiqlimaaa/Web-Admin-Kasir-Penjualan/blob/55c3822aec38859b5e82fb7785a07ba6ab5ac706/assets/login.jpg?raw=true" width="250">
+<img src="https://github.com/putriiqlimaaa/Web-Admin-Kasir-Penjualan/blob/88758524b8be4dbde6795bb26771895023f34a60/assets/laporan%20data%20makanan.jpg" width="250">
 
 ## Struktur Project
 
