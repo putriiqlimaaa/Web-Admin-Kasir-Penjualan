@@ -20,7 +20,8 @@ Aplikasi Sistem Informasi Kasir Berbasis Web (Rakab Mercon) yang digunakan untuk
 - HTML
 - CSS
 - JavaScript
-  
+
+## Screenshots
 <table>
   <tr>
     <td><img src="https://github.com/putriiqlimaaa/Web-Admin-Kasir-Penjualan/blob/55c3822aec38859b5e82fb7785a07ba6ab5ac706/assets/login.jpg?raw=true" width="250"></td>
@@ -34,6 +35,7 @@ Aplikasi Sistem Informasi Kasir Berbasis Web (Rakab Mercon) yang digunakan untuk
   </tr>
   <tr>
     <td><img src="https://github.com/putriiqlimaaa/Web-Admin-Kasir-Penjualan/blob/ea5458fb682bd41725e0c96df6201fb9f394f2b0/assets/transaksi.jpg?raw=true" width="250"></td>
+    <td><img src="https://github.com/putriiqlimaaa/Web-Admin-Kasir-Penjualan/blob/e4f4c1815e5cbb161f2e9ea789ea8bc6526822d7/assets/laporan%20uang.jpg?raw=true" width="250"></td>
   </tr>
 </table>
 
