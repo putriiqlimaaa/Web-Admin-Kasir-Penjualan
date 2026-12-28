@@ -22,7 +22,7 @@ Aplikasi Sistem Informasi Kasir Berbasis Web (Rakab Mercon) yang digunakan untuk
 - JavaScript
   
 ## Screenshots
-<img src="[https://github.com/putriiqlimaaa/website-KNN-Prediksi-Penyakit-Maag-Pada-Mahasiswa/blob/b86b97193246b11c202de4722d44201d61bee571/Halaman%20Login.png](https://github.com/putriiqlimaaa/Web-Admin-Kasir-Penjualan/blob/55c3822aec38859b5e82fb7785a07ba6ab5ac706/assets/login.jpg?raw=true" width="200">
+<img src="https://github.com/putriiqlimaaa/Web-Admin-Kasir-Penjualan/blob/55c3822aec38859b5e82fb7785a07ba6ab5ac706/assets/login.jpg?raw=true" width="200">
 
 ## Struktur Project
 
