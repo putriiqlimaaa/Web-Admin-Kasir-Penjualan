@@ -21,15 +21,15 @@ Aplikasi Sistem Informasi Kasir Berbasis Web (Rakab Mercon) yang digunakan untuk
 - CSS
 - JavaScript
   
-## Screenshots
-<img src="https://github.com/putriiqlimaaa/Web-Admin-Kasir-Penjualan/blob/55c3822aec38859b5e82fb7785a07ba6ab5ac706/assets/login.jpg?raw=true" width="250">
-<img src="https://github.com/putriiqlimaaa/Web-Admin-Kasir-Penjualan/blob/88758524b8be4dbde6795bb26771895023f34a60/assets/laporan%20data%20makanan.jpg?raw=true" width="250">
-<img src="https://github.com/putriiqlimaaa/Web-Admin-Kasir-Penjualan/blob/ea5458fb682bd41725e0c96df6201fb9f394f2b0/assets/pelanggan.jpg?raw=true" width="250">
-<img src="https://github.com/putriiqlimaaa/Web-Admin-Kasir-Penjualan/blob/ea5458fb682bd41725e0c96df6201fb9f394f2b0/assets/pesanan.jpg?raw=true" width="250">
-<img src="https://github.com/putriiqlimaaa/Web-Admin-Kasir-Penjualan/blob/ea5458fb682bd41725e0c96df6201fb9f394f2b0/assets/data%20pesanan.jpg?raw=true" width="250">
-<img src="https://github.com/putriiqlimaaa/Web-Admin-Kasir-Penjualan/blob/ea5458fb682bd41725e0c96df6201fb9f394f2b0/assets/data%20penambahan%20makanan.jpg?raw=true" width="250">
-<img src="https://github.com/putriiqlimaaa/Web-Admin-Kasir-Penjualan/blob/ea5458fb682bd41725e0c96df6201fb9f394f2b0/assets/transaksi.jpg?raw=true" width="250">
-<img src="https://github.com/putriiqlimaaa/Web-Admin-Kasir-Penjualan/blob/ea5458fb682bd41725e0c96df6201fb9f394f2b0/assets/transaksi.jpg?raw=true" width="250">
+<div align="center">
+  <img src="https://github.com/putriiqlimaaa/Web-Admin-Kasir-Penjualan/blob/55c3822aec38859b5e82fb7785a07ba6ab5ac706/assets/login.jpg?raw=true" width="250">
+  <img src="https://github.com/putriiqlimaaa/Web-Admin-Kasir-Penjualan/blob/88758524b8be4dbde6795bb26771895023f34a60/assets/laporan%20data%20makanan.jpg?raw=true" width="250">
+  <img src="https://github.com/putriiqlimaaa/Web-Admin-Kasir-Penjualan/blob/ea5458fb682bd41725e0c96df6201fb9f394f2b0/assets/pelanggan.jpg?raw=true" width="250">
+  <img src="https://github.com/putriiqlimaaa/Web-Admin-Kasir-Penjualan/blob/ea5458fb682bd41725e0c96df6201fb9f394f2b0/assets/pesanan.jpg?raw=true" width="250">
+  <img src="https://github.com/putriiqlimaaa/Web-Admin-Kasir-Penjualan/blob/ea5458fb682bd41725e0c96df6201fb9f394f2b0/assets/data%20pesanan.jpg?raw=true" width="250">
+  <img src="https://github.com/putriiqlimaaa/Web-Admin-Kasir-Penjualan/blob/ea5458fb682bd41725e0c96df6201fb9f394f2b0/assets/data%20penambahan%20makanan.jpg?raw=true" width="250">
+  <img src="https://github.com/putriiqlimaaa/Web-Admin-Kasir-Penjualan/blob/ea5458fb682bd41725e0c96df6201fb9f394f2b0/assets/transaksi.jpg?raw=true" width="250">
+</div>
 
 ## Struktur Project
 
