@@ -13,7 +13,7 @@ Aplikasi Sistem Informasi Kasir Berbasis Web (Rakab Mercon) yang digunakan untuk
 - **Data Uang:** Mengelola data keuangan.
 - **Export Laporan:** Mengunduh laporan makanan, pelanggan, pesanan, transaksi, dan keuangan.
 
-## Teknologi yang Digunakan
+## Teknologi
 
 - PHP
 - MySQL
@@ -39,6 +39,34 @@ Aplikasi Sistem Informasi Kasir Berbasis Web (Rakab Mercon) yang digunakan untuk
   </tr>
 </table>
 
+
+## Instalasi dan Menjalankan Aplikasi
+
+1. Clone repository:
+
+   ```bash
+   git clone https://github.com/putriiqlimaaa/Web-Admin-Kasir-Penjualan.git
+   ```
+
+2. Pindahkan folder project ke direktori `htdocs` pada XAMPP.
+
+3. Jalankan Apache dan MySQL melalui XAMPP Control Panel.
+
+4. Buka phpMyAdmin melalui browser:
+
+   ```text
+   http://localhost/phpmyadmin
+   ```
+
+5. Buat database dan import file `rakab.sql`.
+
+6. Sesuaikan konfigurasi koneksi database pada file project jika diperlukan.
+
+7. Jalankan aplikasi melalui browser:
+
+   ```text
+   http://localhost/Web-Admin-Kasir-Penjualan/
+   ```
 
 ## Struktur Project
 
@@ -67,37 +95,7 @@ Web-Admin-Kasir-Penjualan/
 └── view.php
 ```
 
-## Instalasi dan Menjalankan Project
-
-1. Clone repository:
-
-   ```bash
-   git clone https://github.com/putriiqlimaaa/Web-Admin-Kasir-Penjualan.git
-   ```
-
-2. Pindahkan folder project ke direktori `htdocs` pada XAMPP.
-
-3. Jalankan Apache dan MySQL melalui XAMPP Control Panel.
-
-4. Buka phpMyAdmin melalui browser:
-
-   ```text
-   http://localhost/phpmyadmin
-   ```
-
-5. Buat database dan import file `rakab.sql`.
-
-6. Sesuaikan konfigurasi koneksi database pada file project jika diperlukan.
-
-7. Jalankan aplikasi melalui browser:
-
-   ```text
-   http://localhost/
-   ```
-
-## Database
-
-Database menggunakan MySQL dengan file SQL bernama `rakab.sql` yang tersedia di repository.
+*Struktur direktori dapat berkembang sesuai penambahan fitur aplikasi.*
 
 ## Developer
 
