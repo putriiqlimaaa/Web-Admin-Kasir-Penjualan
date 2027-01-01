@@ -1,6 +1,6 @@
 # Web Admin Kasir Penjualan
 
-Aplikasi Sistem Informasi Kasir Berbasis Web (Rakab Mercon) yang digunakan untuk membantu pengelolaan aktivitas penjualan, mulai dari pengelolaan data makanan, penambahan stok makanan, pelanggan, pesanan, transaksi, hingga laporan keuangan.
+Sistem Informasi Kasir Berbasis Web (Rakab Mercon) yang digunakan untuk membantu pengelolaan aktivitas penjualan, mulai dari pengelolaan data makanan, penambahan stok makanan, pelanggan, pesanan, transaksi, hingga laporan keuangan.
 
 ## Fitur Utama
 
@@ -40,7 +40,7 @@ Aplikasi Sistem Informasi Kasir Berbasis Web (Rakab Mercon) yang digunakan untuk
 </table>
 
 
-## Instalasi dan Menjalankan Aplikasi
+## Instalasi dan Menjalankan Website
 
 1. Clone repository:
 
